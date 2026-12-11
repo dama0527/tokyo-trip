@@ -55,7 +55,7 @@ h3{font-size:16px;margin:0 0 4px}
 .tl .x{flex:1}
 .tl .x i{display:block;font-style:normal;color:var(--mut);font-size:13px}
 .empty{text-align:center;color:var(--mut);padding:40px 16px}
-a{color:var(--sky);text-underline-offset:3px}.deco{margin:4px auto 14px;filter:drop-shadow(0 0 16px rgba(255,170,70,.45));background-repeat:no-repeat;background-size:100% 100%}.deco.hotel{margin:4px auto 0;width:min(420px,100%);aspect-ratio:800/580;background-image:var(--hotelart)}.deco.peg{width:min(300px,80%);aspect-ratio:600/360;background-image:var(--peg);margin:0 0 6px auto}.hr{margin:4px 0}.hr small{color:var(--mut);font-size:12px}.deco.hotel+.card{margin-top:-1px}.deco.sleep{width:min(520px,100%);aspect-ratio:900/600;background-image:var(--sleep);margin:0 auto 14px}details.acc summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;font-weight:700;font-size:16px;min-height:28px}details.acc summary::-webkit-details-marker{display:none}details.acc summary::after{content:"+";font-size:26px;line-height:1;font-weight:400;color:var(--acc)}details.acc[open] summary::after{content:"×"}details.acc summary:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:8px}details.acc[open] .info{margin-top:10px}details.acc h4{margin:14px 0 4px;font-size:15px;color:var(--sky)}details.acc p{margin:4px 0;font-size:14px;line-height:1.75}ul.info{margin:0;padding-left:20px}ul.info li{margin:4px 0}
+a{color:var(--sky);text-underline-offset:3px}.deco{margin:4px auto 14px;filter:drop-shadow(0 0 16px rgba(255,170,70,.45));background-repeat:no-repeat;background-size:100% 100%}.deco.hotel{margin:4px auto 0;width:min(420px,100%);aspect-ratio:800/580;background-image:var(--hotelart)}.deco.peg{width:min(300px,80%);aspect-ratio:600/360;background-image:var(--peg);margin:0 0 6px auto}.hr{margin:4px 0}.hr small{color:var(--mut);font-size:12px}.deco.hotel+.card{margin-top:-1px}.deco.sleep{width:100vw;aspect-ratio:900/600;background-image:var(--sleep);margin:0 calc(50% - 50vw) -40px}@media (min-width:800px){.deco.sleep{width:100%;margin:0 auto 14px}}details.acc summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;font-weight:700;font-size:16px;min-height:28px}details.acc summary::-webkit-details-marker{display:none}details.acc summary::after{content:"+";font-size:26px;line-height:1;font-weight:400;color:var(--acc)}details.acc[open] summary::after{content:"×"}details.acc summary:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:8px}details.acc[open] .info{margin-top:10px}details.acc h4{margin:14px 0 4px;font-size:15px;color:var(--sky)}details.acc p{margin:4px 0;font-size:14px;line-height:1.75}details.acc .en{display:block;font-weight:400;font-size:14px;color:var(--mut)}details.acc .gap{height:8px;margin:0}details.acc .mt{color:var(--mut)}ul.info{margin:0;padding-left:20px}ul.info li{margin:4px 0}
 </style>
 </head>
 <body>
@@ -88,7 +88,10 @@ a{color:var(--sky);text-underline-offset:3px}.deco{margin:4px auto 14px;filter:d
 
 <section id="hotel" hidden>
 <div class="deco hotel" role="img" aria-label="四隻動物依偎在一起"></div>
-<div class="card"><div class="hr"><b>12/15 川越</b></div><div class="hr"><b>12/16 鎌倉</b></div><div class="hr"><b>12/17 江之島岩本樓本館</b> <small>（預計）</small></div><div class="hr"><b>12/18 APA飯店 - 品川泉岳寺站前</b> <small>（離羽田近）</small></div></div>
+<details class="card acc"><summary><span>Day1  12/15  川越王子大飯店<small class="en">Kawagoe Prince Hotel</small></span></summary><p>入住 14:00 / 退房 11:00</p><p>〒 埼玉県川越市新富町１丁目22</p><p class="gap"></p><p>無早餐，現場付</p><p>Double Room Type C Non-Smoking</p><p>訂房網：飯店官網</p></details>
+<details class="card acc"><summary><span>Day2  12/16  鐮倉可可尼東正酒店<small class="en">Tosei Hotel Cocone Kamakura</small></span></summary><p>入住 15:00 / 退房 10:00</p><p>〒 No. 10-1, 7 Ban, Onarimachi, 鎌倉</p><p class="gap"></p><p>含早餐，已付清</p><p>雙床房，有公共浴池</p><p>訂房網：Agoda</p></details>
+<details class="card acc"><summary><span>Day3  12/17  江之島岩本樓本館<small class="en">Iwamotoro</small></span></summary><p>入住 15:00-19:00 / 退房 10:00</p><p>〒 神奈川縣, 藤澤, Enoshima 2-2-7</p><p class="gap"></p><p>含早餐，已付清</p><p>日式床鋪，有文化財公共浴池</p><p>訂房網：Booking.com</p></details>
+<details class="card acc"><summary>Day4  12/18  APA 品川戶越站前飯店</summary><p>入住 15:00 / 退房 10:00</p><p>〒 東京都品川區戶越 1-15-17</p><p class="gap"></p><p>不含早餐</p><p>訂房網：(尚未訂)</p></details>
 <div class="deco sleep" role="img" aria-label="兩隻羊睡在床上"></div>
 </section>
 
@@ -110,7 +113,7 @@ var D=[
 {d:17,w:"四",t:"鎌倉 → 江之島整天",stay:"宿江之島",tags:["鶴岡八幡宮","鎌倉高校前","江之島","海燭塔"],g:"早上經鎌倉高校前到江之島，傍晚環島跑步看夕陽，晚上看海燭塔光彩祭典，住江之島。",
  s:[["07:00","鶴岡八幡宮","6:00～20:00，從鎌倉車站走路10分鐘"],["08:30","退房，前往鎌倉站"],["09:15","江之電→鎌倉高校前駅（灌籃高手場景）","約15分車程"],["10:15","江之電→江之島岩本樓本館寄物"],["10:45","江島神社、仲見世通"],["中午","生しらす丼午餐"],["13:30","岩屋洞窟","約16:30前入場，強風可能關閉"],["15:00","岩本樓本館休息換裝"],["15:30","環島跑步（約2–6公里）"],["","稚兒之淵看夕陽與富士山，神奈川景勝50選","日落約16:30"],["17:00","江之島海燭塔（江之島繽紛光彩祭典）","約至20:00"],["晚上","住岩本樓本館"]]},
 {d:18,w:"五",t:"味之素飲食文化基金會 + 東京鐵塔",stay:"宿品川",tags:["味之素飲食文化基金會","芝公園聖誕市集","東京鐵塔","六本木櫸樹坂燈飾"],g:"早上回東京，上午去味之素飲食文化基金會，中午逛芝公園聖誕市集，傍晚登東京鐵塔，晚上看六本木櫸樹坂燈飾。",
- s:[["07:45","搭江之電→藤澤→品川","約1小時30分"],["09:15","APA品川泉岳寺站前 寄放行李"],["10:00","味之素飲食文化基金會"],["中午","芝公園聖誕市集","都立芝公園4號地（御成門站前廣場），都營三田線御成門站 A6 出口<br>成人平日¥1,000"],["16:00前","東京鐵塔主展望台看夕陽與夜景"],["晚上","六本木櫸樹坂燈飾","17:00～22:00點燈<br>六本木櫸樹坂通・六本木之丘周邊；<br>日比谷線六本木站 1C 出口、都營大江戶線六本木站 3 號出口"],["晚上","住APA品川泉岳寺站前"]]},
+ s:[["07:45","搭江之電→藤澤→品川","約1小時30分"],["09:15","APA 品川戶越站前飯店 寄放行李"],["10:00","味之素飲食文化基金會"],["中午","芝公園聖誕市集","都立芝公園4號地（御成門站前廣場），都營三田線御成門站 A6 出口<br>成人平日¥1,000"],["16:00前","東京鐵塔主展望台看夕陽與夜景"],["晚上","六本木櫸樹坂燈飾","17:00～22:00點燈<br>六本木櫸樹坂通・六本木之丘周邊；<br>日比谷線六本木站 1C 出口、都營大江戶線六本木站 3 號出口"],["晚上","住APA 品川戶越站前飯店"]]},
 {d:19,w:"六",t:"返程",stay:"",tags:["羽田機場"],g:"清晨前往羽田，06:40 辦理登機。",
  s:[["06:00","退房，京急線到羽田國際線航廈","約20分"],["06:40","辦理登機"],["08:40","羽田起飛（JAL）"],["11:40","抵達松山機場"]]}
 ];
